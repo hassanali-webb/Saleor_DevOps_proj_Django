@@ -9,12 +9,12 @@ supported-markers = [
 ]
 
 [options]
-exclude-newer = "2026-03-17T14:10:57.981314838Z"
+exclude-newer = "2026-03-23T14:15:39.811162553Z"
 exclude-newer-span = "P3W"
 
 [options.exclude-newer-package]
 django = "2026-04-07T14:30:00Z"
-pyjwt = { timestamp = "2026-03-28T14:10:57.981360004Z", span = "P10D" }
+pyjwt = { timestamp = "2026-04-03T14:15:39.811172847Z", span = "P10D" }
 
 [[package]]
 name = "amqp"
@@ -246,14 +246,14 @@ wheels = [
 
 [[package]]
 name = "braintree"
-version = "4.31.0"
+version = "4.42.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests", marker = "platform_python_implementation != 'PyPy'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c4/0b/aa7b9074d0758165953ef6c62a96aacec888fd57138e0eb3f25be9515e67/braintree-4.31.0.tar.gz", hash = "sha256:de383469ae0f824efba7e2d726c13927090d6a9305e1c49de1cb258b2868d43d", size = 103599, upload-time = "2024-10-29T17:31:57.906Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/d9/36d2afa50d4cffd2922a750ec0fe8b79d2885108a7050d77def52b693b10/braintree-4.42.0.tar.gz", hash = "sha256:6cb85424c151ecf49523986b687188774bc5868519025a8d548ffb1cf6df6964", size = 108017, upload-time = "2026-02-02T20:18:52.488Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/26/88/9397720744fc5f795eebbdbd3dd25daa394c31423929026626d22f85fb2d/braintree-4.31.0-py2.py3-none-any.whl", hash = "sha256:426011f92418703809007f387c3ce13b03535ad6f67244171ff2b417369e3693", size = 149758, upload-time = "2024-10-29T17:31:56.269Z" },
+    { url = "https://files.pythonhosted.org/packages/0d/ad/cde7438a95d96365d406fc7c453213389a1911b4b24364350900415ee530/braintree-4.42.0-py2.py3-none-any.whl", hash = "sha256:5f809216510f331fb2a7233e949080908d09931afc9572615da684c9cdb2d751", size = 168513, upload-time = "2026-02-02T20:18:50.968Z" },
 ]
 
 [[package]]
@@ -2644,7 +2644,7 @@ requires-dist = [
     { name = "babel", specifier = ">=2.8,<2.18" },
     { name = "boto3", specifier = "~=1.28" },
     { name = "botocore", specifier = "~=1.37" },
-    { name = "braintree", specifier = ">=4.2,<4.32" },
+    { name = "braintree", specifier = ">=4.42.0,<4.43" },
     { name = "celery", extras = ["redis", "sqs"], specifier = ">=4.4.5,<6.0.0" },
     { name = "cryptography", specifier = ">=44.0.2,<47" },
     { name = "dj-database-url", specifier = ">=2,<3" },
