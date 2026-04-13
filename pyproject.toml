@@ -185,6 +185,9 @@ Populates database with sample data and creates admin user with credentials:
 - password: admin
 """
 
+dev.cmd = "python scripts/dev.py"
+dev.help = "Start infrastructure and all services (API, Worker, Scheduler) in one command"
+
 test.cmd="pytest --reuse-db"
 test.help = "Run tests with db reuse to speed up testing time"
 
